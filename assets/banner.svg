@@ -1,1 +1,124 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440"><title>Miguel Alejandro Hernández — Business × Technology × AI</title><rect width="1200" height="440" fill="#111C30"/><g font-family="Arial,sans-serif" text-anchor="middle"><text x="600" y="74" fill="#8AD5E8" font-size="20" font-weight="650">BUSINESS × TECHNOLOGY × AI</text><text x="600" y="148" fill="#FFFFFF" font-size="48" font-weight="650">Miguel Alejandro Hernández</text></g><g fill="none" stroke-linecap="round"><g stroke="#29445D" stroke-width="3"><circle cx="170" cy="255" r="68"/><circle cx="313" cy="255" r="68"/><circle cx="456" cy="255" r="68"/><circle cx="599" cy="255" r="68"/><circle cx="742" cy="255" r="68"/><circle cx="885" cy="255" r="68"/><circle cx="1028" cy="255" r="68"/></g><path d="M102 255 H1096" stroke="#64B8CE" stroke-width="2.5"/><g stroke="#64B8CE" stroke-width="2.6"><path d="M170 255 L456 185 L599 255 L742 185 L885 255"/><path d="M313 255 L456 185 L599 255 L742 325 L885 255 L1028 255"/></g></g><g fill="#8AD5E8"><circle cx="170" cy="255" r="12"/><circle cx="313" cy="255" r="12"/><circle cx="456" cy="255" r="12"/><circle cx="599" cy="255" r="12"/><circle cx="742" cy="255" r="12"/><circle cx="885" cy="255" r="12"/><circle cx="1028" cy="255" r="12"/></g><text x="600" y="397" fill="#A5D5E8" font-family="Arial,sans-serif" font-size="28" text-anchor="middle">Exploring what's possible. Building what's useful.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+<title id="title">Miguel Alejandro Hernández — Business × Technology × AI</title>
+<desc id="desc">A minimal architectural wireframe sculpture of two interwoven translucent surfaces, representing the intersection of business strategy, technology and artificial intelligence.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0A1220"/>
+    <stop offset=".52" stop-color="#111D30"/>
+    <stop offset="1" stop-color="#0B1424"/>
+  </linearGradient>
+  <radialGradient id="ambient" cx="50%" cy="54%" r="54%">
+    <stop offset="0" stop-color="#2B7190" stop-opacity=".19"/>
+    <stop offset=".58" stop-color="#172B49" stop-opacity=".08"/>
+    <stop offset="1" stop-color="#0A1220" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="ribbonA" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#64D5E7" stop-opacity=".02"/>
+    <stop offset=".48" stop-color="#4DB8D2" stop-opacity=".17"/>
+    <stop offset="1" stop-color="#8A91E8" stop-opacity=".09"/>
+  </linearGradient>
+  <linearGradient id="ribbonB" x1="0" y1="1" x2="1" y2="0">
+    <stop offset="0" stop-color="#8C83E9" stop-opacity=".08"/>
+    <stop offset=".5" stop-color="#5A9FD0" stop-opacity=".15"/>
+    <stop offset="1" stop-color="#75D9E4" stop-opacity=".025"/>
+  </linearGradient>
+  <linearGradient id="edgeA" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#5AC7DD" stop-opacity=".15"/>
+    <stop offset=".48" stop-color="#8AE7F0" stop-opacity=".95"/>
+    <stop offset="1" stop-color="#8E91F2" stop-opacity=".22"/>
+  </linearGradient>
+  <linearGradient id="edgeB" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#8F8BF0" stop-opacity=".22"/>
+    <stop offset=".5" stop-color="#77BFE0" stop-opacity=".9"/>
+    <stop offset="1" stop-color="#65D8E1" stop-opacity=".2"/>
+  </linearGradient>
+  <filter id="softGlow" x="-40%" y="-80%" width="180%" height="260%">
+    <feGaussianBlur stdDeviation="9"/>
+  </filter>
+  <filter id="fineGlow" x="-30%" y="-60%" width="160%" height="220%">
+    <feGaussianBlur stdDeviation="2.4"/>
+  </filter>
+  <pattern id="microGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+    <path d="M36 0H0V36" fill="none" stroke="#8DB8D2" stroke-opacity=".045" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect width="1200" height="440" fill="url(#bg)"/>
+<rect width="1200" height="440" fill="url(#ambient)"/>
+<rect x="22" y="22" width="1156" height="396" rx="3" fill="none" stroke="#7695B4" stroke-opacity=".16"/>
+<rect x="40" y="40" width="1120" height="360" fill="url(#microGrid)" opacity=".44"/>
+
+<!-- Fine architectural registration marks -->
+<g fill="none" stroke="#91B8D0" stroke-opacity=".35" stroke-width="1">
+  <path d="M58 72V58H72M1128 58H1142V72M58 368V382H72M1128 382H1142V368"/>
+  <path d="M112 211H176M1024 211H1088" stroke-opacity=".18"/>
+  <path d="M600 170V184M600 326V340" stroke-opacity=".25"/>
+</g>
+<g fill="#9ABBD0" fill-opacity=".55" font-family="Arial,sans-serif" font-size="10" letter-spacing="2.2">
+  <text x="78" y="204">01 / STRATEGY</text>
+  <text x="1122" y="204" text-anchor="end">02 / SYSTEMS</text>
+</g>
+
+<!-- Header -->
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+  <text x="600" y="76" fill="#8AD5E8" font-size="14" font-weight="700" letter-spacing="4.2">BUSINESS  ×  TECHNOLOGY  ×  AI</text>
+  <text x="600" y="137" fill="#F2F6FB" font-size="49" font-weight="600" letter-spacing="-.8">Miguel Alejandro Hernández</text>
+</g>
+
+<!-- Ambient light beneath the sculptural form -->
+<path d="M260 245C390 110 500 130 600 230S820 350 940 205" fill="none" stroke="#59C6DE" stroke-opacity=".22" stroke-width="24" filter="url(#softGlow)"/>
+<path d="M260 205C390 340 500 320 600 220S820 100 940 245" fill="none" stroke="#8A86E8" stroke-opacity=".18" stroke-width="20" filter="url(#softGlow)"/>
+
+<!-- Interwoven translucent surfaces -->
+<path d="M252 244C365 126 486 126 600 218C714 310 835 316 948 184L948 218C835 350 714 344 600 252C486 160 365 160 252 278Z" fill="url(#ribbonA)" stroke="url(#edgeA)" stroke-width="1.35"/>
+<path d="M252 190C365 308 486 308 600 222C714 136 835 130 948 260L948 294C835 164 714 170 600 256C486 342 365 342 252 224Z" fill="url(#ribbonB)" stroke="url(#edgeB)" stroke-width="1.35"/>
+
+<!-- Surface contour lines: the object reads as a designed 3D mesh -->
+<g fill="none" stroke="#8ADBE8" stroke-width=".9" stroke-opacity=".34">
+  <path d="M270 251C375 145 490 143 600 230C710 317 824 323 930 195"/>
+  <path d="M270 260C375 154 490 152 600 239C710 326 824 332 930 204"/>
+  <path d="M270 269C375 163 490 161 600 248C710 335 824 341 930 213"/>
+  <path d="M270 278C375 172 490 170 600 257C710 344 824 350 930 222"/>
+</g>
+<g fill="none" stroke="#A6A1F0" stroke-width=".9" stroke-opacity=".3">
+  <path d="M270 199C375 305 490 303 600 230C710 157 824 151 930 269"/>
+  <path d="M270 208C375 314 490 312 600 239C710 166 824 160 930 278"/>
+  <path d="M270 217C375 323 490 321 600 248C710 175 824 169 930 287"/>
+  <path d="M270 226C375 332 490 330 600 257C710 184 824 178 930 296"/>
+</g>
+
+<!-- Cross-sections and structural ribs -->
+<g fill="none" stroke="#9DDCE8" stroke-opacity=".42" stroke-width=".85">
+  <path d="M326 210C348 228 348 251 326 271"/>
+  <path d="M390 164C418 207 418 259 390 304"/>
+  <path d="M458 143C488 194 488 278 458 327"/>
+  <path d="M526 164C548 201 548 269 526 306"/>
+  <path d="M600 218C600 230 600 244 600 256"/>
+  <path d="M674 164C652 201 652 269 674 306"/>
+  <path d="M742 143C712 194 712 278 742 327"/>
+  <path d="M810 164C782 207 782 259 810 304"/>
+  <path d="M874 210C852 228 852 251 874 271"/>
+</g>
+
+<!-- Crisp silhouette edges -->
+<g fill="none" stroke-linecap="round">
+  <path d="M252 244C365 126 486 126 600 218C714 310 835 316 948 184" stroke="#82DCE8" stroke-width="1.8" stroke-opacity=".9"/>
+  <path d="M252 278C365 160 486 160 600 252C714 344 835 350 948 218" stroke="#65BFD9" stroke-width="1.1" stroke-opacity=".72"/>
+  <path d="M252 190C365 308 486 308 600 222C714 136 835 130 948 260" stroke="#A29CF0" stroke-width="1.5" stroke-opacity=".78"/>
+  <path d="M252 224C365 342 486 342 600 256C714 170 835 164 948 294" stroke="#7F9EDC" stroke-width="1.1" stroke-opacity=".62"/>
+</g>
+
+<!-- Central intersection: a precise, luminous architectural joint -->
+<g transform="translate(600 237)">
+  <path d="M0 -17L13 0L0 17L-13 0Z" fill="#8AD5E8" fill-opacity=".09" stroke="#A8EAF0" stroke-opacity=".9" stroke-width="1.1"/>
+  <path d="M0 -7L6 0L0 7L-6 0Z" fill="#B5F3F2" fill-opacity=".85"/>
+  <path d="M-30 0H-17M17 0H30M0 -30V-17M0 17V30" stroke="#9BE3EA" stroke-opacity=".65" stroke-width="1"/>
+</g>
+<path d="M600 237L600 183M600 291V318" stroke="#8AD5E8" stroke-opacity=".24" stroke-width="1" stroke-dasharray="2 5"/>
+
+<!-- Footer -->
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+  <text x="600" y="384" fill="#C5D8E7" font-size="20" font-weight="400" letter-spacing=".35">Exploring what's possible. Building what's useful.</text>
+  <text x="600" y="402" fill="#7898B5" font-size="9" letter-spacing="3.2">IDEAS  /  SYSTEMS  /  IMPLEMENTATION</text>
+</g>
+</svg>
