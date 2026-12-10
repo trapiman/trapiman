@@ -1,4 +1,4 @@
-![BUSINESS × TECHNOLOGY × AI — Miguel Alejandro Hernández — Exploring what's possible. Building what's useful.](assets/banner.svg)
+![BUSINESS × TECHNOLOGY × AI — Exploring what's possible. Building what's useful.](assets/banner.svg)
 
 **AI Implementation | Business Strategy | Digital Product Development**
 

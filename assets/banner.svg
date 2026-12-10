@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
-<title id="title">Miguel Alejandro Hernández — Business × Technology × AI</title>
+<title id="title">Business × Technology × AI</title>
 <desc id="desc">A minimal architectural wireframe sculpture of two interwoven translucent surfaces, representing the intersection of business strategy, technology and artificial intelligence.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
@@ -62,7 +62,6 @@
 <!-- Header -->
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
   <text x="600" y="76" fill="#8AD5E8" font-size="14" font-weight="700" letter-spacing="4.2">BUSINESS  ×  TECHNOLOGY  ×  AI</text>
-  <text x="600" y="137" fill="#F2F6FB" font-size="49" font-weight="600" letter-spacing="-.8">Miguel Alejandro Hernández</text>
 </g>
 
 <!-- Ambient light beneath the sculptural form -->
